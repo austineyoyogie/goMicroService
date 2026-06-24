@@ -1,0 +1,11 @@
+Router Logger: 2026/06/08 00:07:34 Api.go:73: Request received: Method POST, Path: /v3/login
+Router Logger: 2026/06/08 19:33:01 Api.go:73: Request received: Method POST, Path: /v3/login
+Router Logger: 2026/06/08 19:33:20 Api.go:73: Request received: Method GET, Path: /v3/allusers
+Router Logger: 2026/06/08 19:33:46 Api.go:73: Request received: Method GET, Path: /v3/allusers
+Router Logger: 2026/06/08 19:34:10 Api.go:73: Request received: Method GET, Path: /v3/profile
+Router Logger: 2026/06/08 19:35:19 Api.go:73: Request received: Method POST, Path: /v3/login
+Router Logger: 2026/06/08 19:35:42 Api.go:73: Request received: Method GET, Path: /v3/profile
+Router Logger: 2026/06/08 19:38:52 Api.go:73: Request received: Method GET, Path: /v3/profile/1
+Router Logger: 2026/06/08 19:39:46 Api.go:73: Request received: Method GET, Path: /v3/show/019db34b-294f-7937-967b-5f20f1abc25c
+Router Logger: 2026/06/08 19:40:38 Api.go:73: Request received: Method POST, Path: /v3/login
+Router Logger: 2026/06/08 19:41:13 Api.go:73: Request received: Method GET, Path: /v3/show/019db34b-294f-7937-967b-5f20f1abc25c
